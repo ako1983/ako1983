@@ -1,13 +1,49 @@
-# Welcome to my world! ♎
+# Hi, I'm Ako 👋
 
-I'm a researcher interested in 🌊 climate change ♒ artificial intelligence 🛰️
+**AI Engineer · Data Scientist · Climate Researcher**
 
-🔭 I’m currently working on Fine Tunning an LLM for an exciting project! ♟️
+I build intelligent systems at the intersection of AI and science — multi-agent LLM pipelines, RAG systems, geospatial AI, and physics-informed deep learning.
 
-🌱 I’m currently learning Kolmogorov-Arnold representation theorem 🧑‍🔬 & Physics Informed Deep Learning 🏹
+---
 
-👯 I’m looking to collaborate on projects within the intersection of climate change + AI: 🌎 + 🤖
+### 🔭 What I'm working on
+- **Ground-Truth** — autonomous flood-damage assessment from real satellite & terrain data
+- **Enterprise SQL Agent** — AI-native text-to-SQL for enterprise teams
+- **GeoScout** — mineral exploration with Sentinel-2 imagery + LangGraph agents
 
-💬 Ask me about: Climate Change - Artificial Intelligence 🐈‍⬛ & 🤗
+### 🌱 What I'm exploring
+- Kolmogorov-Arnold Networks (KAN)
+- Physics-Informed Deep Learning
+- Agentic AI evaluation & observability
 
-⚡ Fun fact: I can play chess blindfully! ♟️
+### 🤝 Looking to collaborate on
+Projects at the intersection of **Climate Change + AI** 🌍🤖
+
+---
+
+### 🛠 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=flat&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+
+---
+
+### 📌 Featured Projects
+
+| Project | Description |
+|---|---|
+| [Ground-Truth](https://github.com/ako1983/Ground-Truth) | Autonomous flood-damage assessment pipeline using satellite & terrain data |
+| [SwarmInspector](https://github.com/ako1983/SwarmInspector) | Multi-agent orchestration tool · WeaveHacks 4 hackathon |
+| [GeoScout](https://github.com/ako1983/geoscout) | AI mineral exploration with Sentinel-2 + LangGraph + Claude AI |
+| [Enterprise SQL Agent](https://github.com/ako1983/YC_Next) | AI-native text-to-SQL for enterprise teams |
+| [LLM Research Assistant](https://github.com/ako1983/LLM_research_assistant) | RAG assistant with DSPy, LangGraph & ChromaDB |
+| [Modular LLM Architecture](https://github.com/ako1983/modular-llm-architecture) | Multi-agent cognitive architecture for scalable LLM workflows |
+| [GPT-1 From Scratch](https://github.com/ako1983/GPT_1) | Transformer built from scratch with NumPy |
+
+---
+
+⚡ **Fun fact:** I can play chess blindfolded ♟️
