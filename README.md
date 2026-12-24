@@ -49,4 +49,12 @@ Projects at the intersection of **Climate Change + AI** 🌍🤖
 
 ---
 
-⚡ **Fun fact:** I can play chess blindfolded ♟️
+---
+
+### ♟️ Chess
+
+USCF Expert (peak 2033) · FIDE-certified Coach & Arbiter · Plays blindfolded
+
+- **4× DC Chess League Team Champion** (2013–2016) · Best Individual Performance, all 3 seasons
+- 2nd place, Virginia Collegiate Championship (2016) · U20 State Champion (2003)
+- President, GMU Chess Club · Instructor at Mechanic Institute Chess Room (SF), Snow Chess Academy, German School
