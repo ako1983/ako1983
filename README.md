@@ -30,12 +30,20 @@ Projects at the intersection of **Climate Change + AI** 🌍🤖
 
 ### 🛠 Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=flat&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-1d4ed8?style=flat)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat)
+![A2A](https://img.shields.io/badge/A2A-4338ca?style=flat)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![RAG](https://img.shields.io/badge/RAG-0f766e?style=flat)
+![Fine-tuning (LoRA)](https://img.shields.io/badge/Fine--tuning_%28LoRA%29-7c3aed?style=flat)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat)
+![Geospatial AI](https://img.shields.io/badge/Geospatial_AI-15803d?style=flat)
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
 
 ---
 
