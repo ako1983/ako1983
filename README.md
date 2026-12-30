@@ -2,6 +2,13 @@
 
 **AI Engineer · Data Scientist · Climate Researcher**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-1d4ed8?style=flat)](https://ako1983.github.io/)
+[![Resume](https://img.shields.io/badge/Resume-4b5563?style=flat)](https://ako1983.github.io/Ako_Heidari_Resume.pdf)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ako.heidari@gmail.com)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/ako-oak)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ako-heidari)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ako1983)
+
 I build intelligent systems at the intersection of AI and science — multi-agent LLM pipelines, RAG systems, geospatial AI, and physics-informed deep learning.
 
 ---
@@ -22,13 +29,6 @@ Projects at the intersection of **Climate Change + AI** 🌍🤖
 ---
 
 ### 🛠 Tech Stack
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-1d4ed8?style=flat)](https://ako1983.github.io/)
-[![Resume](https://img.shields.io/badge/Resume-4b5563?style=flat)](https://ako1983.github.io/Ako_Heidari_Resume.pdf)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ako.heidari@gmail.com)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/ako-oak)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ako-heidari)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ako1983)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
