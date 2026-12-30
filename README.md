@@ -38,7 +38,6 @@ Projects at the intersection of **Climate Change + AI** 🌍🤖
 ![Fine-tuning (LoRA)](https://img.shields.io/badge/Fine--tuning_%28LoRA%29-7c3aed?style=flat)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat)
 ![Geospatial AI](https://img.shields.io/badge/Geospatial_AI-15803d?style=flat)
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
